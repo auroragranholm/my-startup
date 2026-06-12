@@ -1,0 +1,29 @@
+
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display:400,700|Raleway:300,400,600");
+
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+body {
+  font-family: 'Raleway', sans-serif;
+  font-size: 16px;
+  margin: 0px;
+  background-color: #faf9f7;
+  color: #3a3a3a;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 900px;
+  margin: 40px auto;
+}
